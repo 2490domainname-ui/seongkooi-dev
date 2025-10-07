@@ -1,0 +1,2 @@
+# seongkooi-dev
+ohseongkooi
